@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1e1e24; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.tela-login {
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 850px;
+    max-width: 95%;
+    min-height: 480px;
+}
+
+.lado-desenho {
+    flex: 1;
+    background: linear-gradient(135deg, #6f42c1, #492780); 
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+.lado-desenho h1 { margin-bottom: 10px; }
+
+.caixa-login {
+    flex: 1;
+    padding: 40px;
+    background-color: #fff;
+}
+
+.caixa-login h2 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.opcoes {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.caixa-cadastro {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    width: 700px;
+    max-width: 95%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.caixa-cadastro h2 { color: #492780; }
+.texto-menor {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.linha-campos {
+    display: flex;
+    gap: 20px;
+}
+
+.linha-campos .campo {
+    flex: 1;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    width: 100%;
+    padding: 11px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #6f42c1
+    box-shadow: 0 0 5px rgba(111, 66, 193, 0.3);
+}
+input:focus {
+    border-color: #6f42c1; 
+}
+
+.botao-roxo {
+    width: 100%;
+    padding: 12px;
+    background-color: #6f42c1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.botao-roxo:hover { background-color: #5a32a3; }
+
+.botao-cadastro {
+    display: block;
+    width: 60%;
+    margin: 10px auto 0 auto;
+    padding: 12px;
+    background-color: #492780;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.botao-cadastro:hover { background-color: #381d63; }
+
+.texto-mudar {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+a {
+    color: #6f42c1;
+    text-decoration: none;
+}
+a:hover { text-decoration: underline; }
